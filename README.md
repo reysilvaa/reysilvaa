@@ -2,6 +2,8 @@
 
 Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, TypeScript, and PHP.
 
+Currently focused on work, so public commit activity here is occasional.
+
 ## Active Projects
 
 - **[WhatsRey](https://github.com/rey-workbench/WhatsRey)** — Native C11 WhatsApp Multi-Device desktop client for Linux & Windows (OpenSSL, LMDB, GTK4 + Cairo; zero Electron/Node.js).
