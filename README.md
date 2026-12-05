@@ -23,10 +23,10 @@ Currently focused on work, so public commit activity here is occasional.
 ## Past & Archived Engineering
 
 - **[MSJ-Koperasi](https://github.com/reysilvaa/MSJ-Koperasi)** `[Private]` `[Archived]` — End-to-end cooperative management system (Laravel 12) built during internship at PT Multi Spunindo Jaya Tbk.
-- **[msjframework](https://github.com/rey-workbench/msjframework)** `[Archived]` — Laravel Console package & CLI generator for automated module scaffolding at PT Multi Spunindo Jaya Tbk.
+- **[msjframework](https://github.com/rey-workbench/msjframework)** ([Packagist](https://packagist.org/packages/reysilvaa12/msjframework)) `[Archived]` — Laravel Console package & CLI generator for automated module scaffolding at PT Multi Spunindo Jaya Tbk.
 - **[hiddengarage-cnc](https://github.com/rey-workbench/hiddengarage-cnc)** `[Archived]` — CNC G-Code parser, SVG-to-G-Code converter, and 3D simulator (Next.js 15, TypeScript, Three.js).
 - **[ReyOS (iphone-clone)](https://github.com/rey-workbench/iphone-clone)** `[Archived]` — Browser-based smartphone OS interface in SvelteKit & Supabase with rate-limited API wrapper.
-- **[DSS-AROMAN](https://github.com/rey-workbench/DSS-AROMAN)** · **[DSS-MEREC](https://github.com/rey-workbench/DSS-MEREC)** `[Archived]` — Open-source MCDM decision-support libraries for JavaScript/TypeScript.
+- **[DSS-AROMAN](https://github.com/rey-workbench/DSS-AROMAN)** ([npm](https://www.npmjs.com/package/aroman-dss)) · **[DSS-MEREC](https://github.com/rey-workbench/DSS-MEREC)** ([npm](https://www.npmjs.com/package/merec-dss)) `[Archived]` — Open-source MCDM decision-support libraries for JavaScript/TypeScript.
 - **[dodolanku](https://github.com/rey-workbench/dodolanku)** `[Archived]` — Lightweight Flutter POS cashier application for small retail businesses.
 - **[PBL SportCentre](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/sport-centre)** `[Archived]` — Full-stack reservation system with WebSockets (Next.js, Express).
 - **[Skincare Recommendation](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/rekomendasi-skincare)** `[Archived]` — Flutter app with YOLOv8 acne detection & FastAPI recommendation engine.
@@ -38,7 +38,7 @@ Currently focused on work, so public commit activity here is occasional.
 - **Backend & API:** NestJS (Fastify), Express, FastAPI, Laravel, Odoo ERP, WebSockets, Drizzle ORM, BullMQ
 - **Mobile & ML:** Flutter (Dart), Python, YOLOv8, Jupyter
 - **Databases & Storage:** PostgreSQL, MySQL, SQLite, Redis, MongoDB, LMDB, Supabase
-- **Infra & Tooling:** Docker, Podman, Nginx, Linux (APT/`.deb`), GitHub Actions, pnpm
+- **Infra & Tooling:** Docker, Podman, Nginx, Linux (APT/`.deb`), GitHub Actions, npm, pnpm
 
 ## Archives
 
