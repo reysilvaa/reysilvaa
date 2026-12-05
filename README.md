@@ -7,15 +7,16 @@ Currently focused on work, so public commit activity here is occasional.
 ## Active Projects
 
 - **[WhatsRey](https://github.com/rey-workbench/WhatsRey)** — Native C11 WhatsApp Multi-Device desktop client for Linux & Windows (OpenSSL, LMDB, GTK4 + Cairo; zero Electron/Node.js).
-- **[Reytal](https://github.com/rey-workbench/reytal)** — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`) in NestJS & SvelteKit with WebSockets, QRIS, and WhatsApp automation.
+- **[Reytal](https://github.com/rey-workbench/reytal)** `[Private]` — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`) in NestJS & SvelteKit with WebSockets, QRIS, and WhatsApp automation.
 - **[appimage2deb](https://github.com/rey-workbench/appimage2deb)** — GTK4/libadwaita GUI & CLI converter for packaging `.AppImage` into `.deb` with APT repository distribution.
-- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** · **[mcp-h2h](https://github.com/rey-workbench/mcp-h2h)** — Developer tooling & MCP integrations.
+- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** · **[mcp-h2h](https://github.com/rey-workbench/mcp-h2h)** `[Private]` — Developer tooling & MCP integrations.
+- **[agent-configs](https://github.com/reysilvaa/agent-configs)** `[Private]` — Unified AI agent configuration monorepo for Antigravity, OpenCode, and Freebuff.
 - **[clean-my-disk](https://github.com/reysilvaa/clean-my-disk)** — Windows cache & junk cleaner CLI + interactive TUI written in Go (`bubbletea`).
 - **[wildwest-town](https://github.com/reysilvaa/wildwest-town)** — Interactive 3D Wild West town in Three.js & TypeScript with dynamic weather, terrain, and AI-driven NPCs.
 
 ## Past & Archived Engineering
 
-- **[MSJ-Koperasi](https://github.com/reysilvaa/MSJ-Koperasi)** `[Archived]` — End-to-end cooperative management system (Laravel 12) built during internship at PT Multi Spunindo Jaya Tbk.
+- **[MSJ-Koperasi](https://github.com/reysilvaa/MSJ-Koperasi)** `[Private]` `[Archived]` — End-to-end cooperative management system (Laravel 12) built during internship at PT Multi Spunindo Jaya Tbk.
 - **[msjframework](https://github.com/rey-workbench/msjframework)** `[Archived]` — Laravel Console package & CLI generator for automated module scaffolding at PT Multi Spunindo Jaya Tbk.
 - **[hiddengarage-cnc](https://github.com/rey-workbench/hiddengarage-cnc)** `[Archived]` — CNC G-Code parser, SVG-to-G-Code converter, and 3D simulator (Next.js 15, TypeScript, Three.js).
 - **[ReyOS (iphone-clone)](https://github.com/rey-workbench/iphone-clone)** `[Archived]` — Browser-based smartphone OS interface in SvelteKit & Supabase with rate-limited API wrapper.
