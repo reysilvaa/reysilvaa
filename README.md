@@ -16,9 +16,8 @@ Currently focused on work, so public commit activity here is occasional.
 
 ## Open Source
 
-- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** — Full-featured REST, GraphQL, WebSocket & gRPC API client plugin for [Lerd](https://lerd.sh).
+- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** · **[plugins](https://github.com/rey-workbench/plugins)** `[Fork]` — Full-featured REST, GraphQL, WebSocket & gRPC API client plugin for [Lerd](https://lerd.sh) and its approved plugins registry.
 - **[lean-ctx](https://github.com/rey-workbench/lean-ctx)** ([upstream: yvgude/lean-ctx](https://github.com/yvgude/lean-ctx)) — Context intelligence layer & MCP server for AI agents in Rust.
-- **[plugins](https://github.com/rey-workbench/plugins)** `[Fork]` — Approved plugins registry for Lerd.
 - **[antigravity-downloader](https://github.com/rey-workbench/antigravity-downloader)** `[Fork]` — One-command Antigravity 2.0 installer for Ubuntu/Debian.
 
 ## Past & Archived Engineering
