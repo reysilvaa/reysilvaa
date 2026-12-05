@@ -1,30 +1,26 @@
 # Reynald Silva
 
-Full-stack developer based in Malang, Indonesia, and an Information Technology student at Politeknik Negeri Malang. I build web and mobile applications with a focus on practical, production-ready solutions.
+Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, and TypeScript.
 
-## Tech Stack
+## Selected Work
 
-- **Frontend:** React, Next.js, Svelte / SvelteKit, TypeScript, Tailwind CSS
-- **Backend:** Node.js, NestJS, Express, Laravel, PHP
-- **Mobile:** Flutter
-- **Database:** MySQL, PostgreSQL, MongoDB, SQLite
-- **Other:** Docker, Git, Odoo ERP
+- **[WhatsRey](https://github.com/rey-workbench/WhatsRey)** — Native C11 WhatsApp Multi-Device desktop client for Linux & Windows (OpenSSL, LMDB, GTK4 + Cairo; zero Electron/Node.js).
+- **[Reytal](https://github.com/rey-workbench/reytal)** — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`) in NestJS & SvelteKit with WebSockets, QRIS, and WhatsApp automation.
+- **[appimage2deb](https://github.com/rey-workbench/appimage2deb)** — GTK4/libadwaita GUI & CLI converter for packaging `.AppImage` into `.deb` with APT repository distribution.
+- **[clean-my-disk](https://github.com/reysilvaa/clean-my-disk)** — Windows cache & junk cleaner CLI + interactive TUI written in Go (`bubbletea`).
+- **[wildwest-town](https://github.com/reysilvaa/wildwest-town)** — Interactive 3D Wild West town in Three.js & TypeScript with dynamic weather, terrain, and AI-driven NPCs.
 
-## Selected Projects
+## Core Stack
 
-- **[Rosantibike Motorent (Reytal)](https://github.com/rey-workbench/reytal)** — motorcycle rental booking monorepo (`backend`, `dashboard`, `landing`) powered by NestJS & SvelteKit with QRIS payments, WhatsApp notifications, and real-time booking via WebSockets.
-- [PBL SportCentre](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/sport-centre) `[Archived]` — full-stack reservation system built with Next.js and Express.js (in [kuliah-archive](https://github.com/reysilvaa/kuliah-archive)).
-- [Skincare Recommendation](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/rekomendasi-skincare) `[Archived]` — Flutter app with YOLOv8 acne detection and a FastAPI recommendation engine (in [kuliah-archive](https://github.com/reysilvaa/kuliah-archive)).
-- [Odoo ERP Modules](https://github.com/reysilvaa/smk-archive/tree/main/2021) `[Archived]` — custom Odoo 14 modules for hospital, library, and report management (in [smk-archive](https://github.com/reysilvaa/smk-archive)).
-- [DSS-AROMAN](https://github.com/rey-workbench/DSS-AROMAN) · [DSS-MEREC](https://github.com/rey-workbench/DSS-MEREC) `[Archived]` — open-source MCDM decision-support libraries for JavaScript/TypeScript.
-- [msjframework](https://github.com/rey-workbench/msjframework) `[Archived]` — Laravel console package for automated, standardized module scaffolding.
-- [SIKEP](https://github.com/Naufall1/SIKEP) — digitalized population records for RW-level administration (collaborator).
+- **Systems & CLI:** C11, Go, GTK4, SQLite/LMDB
+- **Web & Backend:** TypeScript, SvelteKit, NestJS, Next.js, Laravel, PostgreSQL, Redis
+- **Infra:** Docker, Podman, Linux
 
-More in my [repositories](https://github.com/reysilvaa?tab=repositories). Some work also lives under the [Rey Workbench](https://github.com/rey-workbench) organization.
+## Archives
 
-## GitHub Stats
+Older coursework and experiments are consolidated under [`kuliah-archive`](https://github.com/reysilvaa/kuliah-archive), [`smk-archive`](https://github.com/reysilvaa/smk-archive), [`technical-test`](https://github.com/reysilvaa/technical-test), and [`bucin-pack`](https://github.com/reysilvaa/bucin-pack).
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=reysilvaa&show_icons=true&hide_border=true)
+More under [reysilvaa](https://github.com/reysilvaa?tab=repositories) and [rey-workbench](https://github.com/rey-workbench).
 
 ## Contact
 
