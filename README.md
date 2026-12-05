@@ -1,24 +1,36 @@
 # Reynald Silva
 
-Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, and TypeScript.
+Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, TypeScript, and PHP.
 
-## Selected Work
+## Active Projects
 
 - **[WhatsRey](https://github.com/rey-workbench/WhatsRey)** — Native C11 WhatsApp Multi-Device desktop client for Linux & Windows (OpenSSL, LMDB, GTK4 + Cairo; zero Electron/Node.js).
 - **[Reytal](https://github.com/rey-workbench/reytal)** — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`) in NestJS & SvelteKit with WebSockets, QRIS, and WhatsApp automation.
 - **[appimage2deb](https://github.com/rey-workbench/appimage2deb)** — GTK4/libadwaita GUI & CLI converter for packaging `.AppImage` into `.deb` with APT repository distribution.
+- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** · **[mcp-h2h](https://github.com/rey-workbench/mcp-h2h)** — Developer tooling & MCP integrations.
 - **[clean-my-disk](https://github.com/reysilvaa/clean-my-disk)** — Windows cache & junk cleaner CLI + interactive TUI written in Go (`bubbletea`).
 - **[wildwest-town](https://github.com/reysilvaa/wildwest-town)** — Interactive 3D Wild West town in Three.js & TypeScript with dynamic weather, terrain, and AI-driven NPCs.
+
+## Past & Archived Engineering
+
+- **[MSJ-Koperasi](https://github.com/reysilvaa/MSJ-Koperasi)** `[Archived]` — End-to-end cooperative management system (Laravel 12) built during internship at PT Multi Spunindo Jaya Tbk.
+- **[msjframework](https://github.com/rey-workbench/msjframework)** `[Archived]` — Laravel Console package & CLI generator for automated module scaffolding at PT Multi Spunindo Jaya Tbk.
+- **[hiddengarage-cnc](https://github.com/rey-workbench/hiddengarage-cnc)** `[Archived]` — CNC G-Code parser, SVG-to-G-Code converter, and 3D simulator (Next.js 15, TypeScript, Three.js).
+- **[ReyOS (iphone-clone)](https://github.com/rey-workbench/iphone-clone)** `[Archived]` — Browser-based smartphone OS interface in SvelteKit & Supabase with rate-limited API wrapper.
+- **[DSS-AROMAN](https://github.com/rey-workbench/DSS-AROMAN)** · **[DSS-MEREC](https://github.com/rey-workbench/DSS-MEREC)** `[Archived]` — Open-source MCDM decision-support libraries for JavaScript/TypeScript.
+- **[dodolanku](https://github.com/rey-workbench/dodolanku)** `[Archived]` — Lightweight Flutter POS cashier application for small retail businesses.
+- **[PBL SportCentre](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/sport-centre)** `[Archived]` — Full-stack reservation system with WebSockets (Next.js, Express).
+- **[Skincare Recommendation](https://github.com/reysilvaa/kuliah-archive/tree/main/pbl/2026/rekomendasi-skincare)** `[Archived]` — Flutter app with YOLOv8 acne detection & FastAPI recommendation engine.
 
 ## Core Stack
 
 - **Systems & CLI:** C11, Go, GTK4, SQLite/LMDB
 - **Web & Backend:** TypeScript, SvelteKit, NestJS, Next.js, Laravel, PostgreSQL, Redis
-- **Infra:** Docker, Podman, Linux
+- **Mobile & Infra:** Flutter, Docker, Podman, Linux
 
 ## Archives
 
-Older coursework and experiments are consolidated under [`kuliah-archive`](https://github.com/reysilvaa/kuliah-archive), [`smk-archive`](https://github.com/reysilvaa/smk-archive), [`technical-test`](https://github.com/reysilvaa/technical-test), and [`bucin-pack`](https://github.com/reysilvaa/bucin-pack).
+Older coursework and consolidated packs: [`kuliah-archive`](https://github.com/reysilvaa/kuliah-archive) · [`smk-archive`](https://github.com/reysilvaa/smk-archive) · [`technical-test`](https://github.com/reysilvaa/technical-test) · [`bucin-pack`](https://github.com/reysilvaa/bucin-pack)
 
 More under [reysilvaa](https://github.com/reysilvaa?tab=repositories) and [rey-workbench](https://github.com/rey-workbench).
 
