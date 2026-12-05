@@ -1,6 +1,6 @@
 # Reynald Silva
 
-Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, TypeScript, and PHP.
+Software engineer based in Malang, Indonesia. Building desktop tools, full-stack web systems, and developer utilities across C, Go, TypeScript, PHP, and Python.
 
 Currently focused on work, so public commit activity here is occasional.
 
@@ -33,9 +33,12 @@ Currently focused on work, so public commit activity here is occasional.
 
 ## Core Stack
 
-- **Systems & CLI:** C11, Go, GTK4, SQLite/LMDB
-- **Web & Backend:** TypeScript, SvelteKit, NestJS, Next.js, Laravel, PostgreSQL, Redis
-- **Mobile & Infra:** Flutter, Docker, Podman, Linux
+- **Systems, Desktop & CLI:** C11, Go (`bubbletea`), GTK4/libadwaita, OpenSSL, CMake, Shell/PowerShell
+- **Frontend & 3D:** TypeScript, JavaScript, SvelteKit, React, Next.js, Tailwind CSS, Three.js, WXT
+- **Backend & API:** NestJS (Fastify), Express, FastAPI, Laravel, Odoo ERP, WebSockets, Drizzle ORM, BullMQ
+- **Mobile & ML:** Flutter (Dart), Python, YOLOv8, Jupyter
+- **Databases & Storage:** PostgreSQL, MySQL, SQLite, Redis, MongoDB, LMDB, Supabase
+- **Infra & Tooling:** Docker, Podman, Nginx, Linux (APT/`.deb`), GitHub Actions, pnpm
 
 ## Archives
 
