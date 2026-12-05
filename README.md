@@ -7,12 +7,19 @@ Currently focused on work, so public commit activity here is occasional.
 ## Active Projects
 
 - **[WhatsRey](https://github.com/rey-workbench/WhatsRey)** — Native C11 WhatsApp Multi-Device desktop client for Linux & Windows (OpenSSL, LMDB, GTK4 + Cairo; zero Electron/Node.js).
-- **[Reytal](https://github.com/rey-workbench/reytal)** `[Private]` — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`) in NestJS & SvelteKit with WebSockets, QRIS, and WhatsApp automation.
+- **[Reytal](https://github.com/rey-workbench/reytal)** `[Private]` — Motorcycle rental platform monorepo (`backend`, `dashboard`, `landing`, `mobile`) in NestJS, SvelteKit, and Flutter with WebSockets, QRIS, and WhatsApp automation.
 - **[appimage2deb](https://github.com/rey-workbench/appimage2deb)** — GTK4/libadwaita GUI & CLI converter for packaging `.AppImage` into `.deb` with APT repository distribution.
-- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** · **[mcp-h2h](https://github.com/rey-workbench/mcp-h2h)** `[Private]` — Developer tooling & MCP integrations.
+- **[mcp-h2h](https://github.com/rey-workbench/mcp-h2h)** `[Private]` — MCP server & H2H integration tooling.
 - **[agent-configs](https://github.com/reysilvaa/agent-configs)** `[Private]` — Unified AI agent configuration monorepo for Antigravity, OpenCode, and Freebuff.
 - **[clean-my-disk](https://github.com/reysilvaa/clean-my-disk)** — Windows cache & junk cleaner CLI + interactive TUI written in Go (`bubbletea`).
 - **[wildwest-town](https://github.com/reysilvaa/wildwest-town)** — Interactive 3D Wild West town in Three.js & TypeScript with dynamic weather, terrain, and AI-driven NPCs.
+
+## Open Source
+
+- **[lerd-apiman](https://github.com/rey-workbench/lerd-apiman)** — Full-featured REST, GraphQL, WebSocket & gRPC API client plugin for [Lerd](https://lerd.sh).
+- **[lean-ctx](https://github.com/rey-workbench/lean-ctx)** `[Fork]` — Context intelligence layer & MCP server for AI agents in Rust.
+- **[plugins](https://github.com/rey-workbench/plugins)** `[Fork]` — Approved plugins registry for Lerd.
+- **[antigravity-downloader](https://github.com/rey-workbench/antigravity-downloader)** `[Fork]` — One-command Antigravity 2.0 installer for Ubuntu/Debian.
 
 ## Past & Archived Engineering
 
